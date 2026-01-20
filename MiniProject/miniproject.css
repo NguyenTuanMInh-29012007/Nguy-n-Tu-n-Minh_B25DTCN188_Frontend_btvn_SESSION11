@@ -1,0 +1,257 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+.head {
+    height: 96.31px;
+    width: 100%;
+    background-color: #ffffff;
+    position:sticky;
+    top: 0;
+    display:flex;
+    align-items: center;
+    z-index: 1000;
+    flex-wrap: wrap;
+    gap: 177px;
+}
+.title {
+    margin-left: 300px;
+    font-size: 35.2px;
+    font-weight: 400;
+    line-height: 56.32px;
+    color: #e76f51;
+}
+
+
+
+.link {
+    text-decoration: none;
+    font-size: 17.6px;
+    font-weight: 500;
+    margin: 20px;
+    color: #3C2F2F;
+
+}
+.button {
+    margin-right: 300px;
+
+}
+
+.button:hover{
+    transition: 0.3s;
+    transform:scale(1.1);
+}
+
+.submit{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 25.6px;
+    padding: 15px;
+    color:#ffffff;
+    background-color: #e76f51;
+    border-radius: 50px;
+    border: none;
+}
+
+.box {
+    display:flex;
+    position:relative;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.content {
+    position:absolute;
+}
+.h1 {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 102.4px;
+    color:#ffffff;
+}
+
+.content p{
+    color:#ffffff;
+    text-align: center;
+    font-size: 22.4px;
+    font-weight: 400;
+}
+
+.submit-2{
+    text-align: center;
+    margin: 24.84px 184.65px;
+    padding: 18px 40px;
+    font-size: 20.8px;
+    font-weight: 600;
+    background-color: #e76f51;
+    border-radius: 50px;
+    border: none;
+    color:#ffffff;
+}
+
+.submit-2:hover{
+    transition: 0.3s;
+    transform:scale(1.1);
+}
+
+.box-2 {
+    background-color: #fff8f0;
+    height: 1184.13;
+}
+.dish {
+    width: 1200px;
+    height: 682.91px;
+    margin: 0 360px;
+}
+
+.mark{
+    color:#e76f51;
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.flex-list {
+    display:flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.item {
+    width:320px;
+    height: 446.11px;
+    background-color: #ffffff;
+    border-radius:20px ;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.item:hover{
+    transition:0.3s;
+    transform:translateY(-5px);
+}
+
+.img {
+    border-radius: 10px;
+    width: 320px;
+    height: 220px;
+    margin-bottom: 28px;
+}
+
+.img:hover{
+    transition:0.3s;
+    transform:scale(1.03);
+}
+
+.name-dish {
+    font-size: 25.6px;
+    font-weight: 700;
+    margin-left:25px;
+    color: #3C2F2F;
+
+}
+.price {
+    font-size: 24px;
+    font-weight: 600;
+    margin-left: 25px; 
+    margin-top: 17.94px;
+    margin-bottom: 16.39px;
+    color:#e76f51;
+
+}
+.description {
+    color: #666666;
+    font-size: 16px;
+    font-weight: 400;
+    margin-left: 25px;
+}
+
+.menu {
+    width: 1200px;
+    margin: 0 360px;
+    padding-bottom: 100px;
+}
+.mark {
+    text-align: center;
+}
+
+.flex-list {
+    display:flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;    
+    
+}
+.flex-item {
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    background-color: #ffffff;
+    width:280px;
+    height: 68.14px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.flex-item:hover{
+    transition:0.3s;
+    transform:translateY(-3px);
+}
+
+.name {
+    font-size: 17.6px;
+    font-weight: 600;
+    color:#3C2F2F;
+}
+.giatien {
+    font-size: 16px;
+    font-weight: 600;
+    color:#e76f51;
+}
+
+.footer {
+    background-color: #3C2F2F;
+    height: 354.22px;
+}
+.flex-foot {
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 186.48px;
+    margin-left: 200px;
+}
+.foot-item {
+    margin-top: 80px;
+    width: 290.65px;
+}
+.foot-sticker {
+    color:#e76f51;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 30.39px;
+}
+
+.foot-item p{
+    font-size: 16px;
+    font-weight: 400;
+    color:#eeeeee;
+}
+
+.line {
+    width: 70%;
+    height: 1px;
+    background-color: #666666;
+    margin-left: 360px;
+    margin-top: 30px;
+}
+
+.end {
+    margin-top: 33px;
+    color:#eeeeee;
+    text-align: center;
+}
+    
